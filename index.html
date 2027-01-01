@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1f2350">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<title>Meu Planner</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<nav id="nav" aria-label="Seções">
+  <strong class="logo">Meu Planner</strong>
+  <button data-v="hoje">◉<span>Hoje</span></button>
+  <button data-v="metas">◎<span>Metas</span></button>
+  <button data-v="ritmo">▥<span>Ritmo</span></button>
+  <button data-v="revisao">✎<span>Revisão</span></button>
+  <button data-v="ajustes">⚙<span>Ajustes</span></button>
+</nav>
+<header><div><h1 id="titulo"></h1><p id="sub"></p></div><button id="conta" type="button"></button></header>
+<main id="tela"></main>
+<dialog id="dlg"></dialog>
+<div id="aviso" role="status"></div>
+<script type="module" src="app.js"></script>
+</body></html>
